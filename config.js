@@ -70,7 +70,7 @@ const CONFIG = {
     {
       type: "chatbox",
       message:
-        "Happy birthday to youu!! Gak nyangka ya, dari orang asing bisa ngelewatin banyak hal bareng. Dari petualangan pertama sampai suka duka yang kita lalui. Mau gimanapun sekarang, jujur aja, semua kenangan itu tetep punya tempat spesial di hidup aku. Happy birthday anyway.",
+        "Happy birthday to youu!! Gak nyangka ya, dari orang asing bisa ngelewatin banyak hal bareng. Dari pertemuan pertama kita suka duka yang kita lalui. Mau gimanapun sekarang, jujur aja, semua kenangan itu tetep punya tempat spesial di hidup aku. Happy birthday anyway.",
       buttonText: "Send",
     },
     {
